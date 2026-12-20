@@ -11,6 +11,6 @@
 """
 
 SCHEDULES = [
-    {"name": "daily", "time": "09:00", "days": "daily", "message": "定期通知です"},
+    {"name": "daily", "time": "22:50", "days": "daily", "message": "定期通知です"},
     # {"name": "weekday-report", "time": "18:00", "days": ["MON", "TUE", "WED", "THU", "FRI"], "message": "今日もお疲れさまでした"},
 ]
